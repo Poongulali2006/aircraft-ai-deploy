@@ -117,11 +117,11 @@ export default function Upload() {
       });
 
     } catch (err) {
-      console.error(err);
-      alert("Prediction Failed");
-      setIsAnalyzing(false);
-      setCurrentStep(0);
-    }
+  console.log(err);
+  console.log(err.response);
+  console.log(err.response?.data);
+  alert(JSON.stringify(err.response?.data || err.message));
+}
   };
     // -----------------------
   // UI
