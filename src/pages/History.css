@@ -1,0 +1,164 @@
+.history-page {
+  min-height: 100vh;
+  background: #f5f7fb;
+  padding: 40px;
+}
+
+.history-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.history-header h1 {
+  font-size: 38px;
+  color: #1f2937;
+  margin-bottom: 8px;
+}
+
+.history-header p {
+  color: #6b7280;
+  font-size: 16px;
+}
+
+.back-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background: #1d4ed8;
+}
+
+.history-controls {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.search-box {
+  width: 350px;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  outline: none;
+  font-size: 15px;
+}
+
+.search-box:focus {
+  border-color: #2563eb;
+}
+
+.table-container {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.history-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.history-table thead {
+  background: #2563eb;
+  color: white;
+}
+
+.history-table th {
+  padding: 18px;
+  text-align: left;
+}
+
+.history-table td {
+  padding: 18px;
+  border-bottom: 1px solid #eee;
+}
+
+.history-table tbody tr:hover {
+  background: #f9fafb;
+}
+
+.risk-low {
+  background: #dcfce7;
+  color: #15803d;
+  padding: 6px 12px;
+  border-radius: 30px;
+  font-weight: 600;
+}
+
+.risk-medium {
+  background: #fef3c7;
+  color: #b45309;
+  padding: 6px 12px;
+  border-radius: 30px;
+  font-weight: 600;
+}
+
+.risk-high {
+  background: #fee2e2;
+  color: #b91c1c;
+  padding: 6px 12px;
+  border-radius: 30px;
+  font-weight: 600;
+}
+
+.empty-box {
+  text-align: center;
+  margin-top: 80px;
+  background: white;
+  padding: 60px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,.08);
+}
+
+.empty-box h2 {
+  margin-bottom: 15px;
+}
+
+.empty-box p {
+  color: gray;
+}
+
+.upload-btn {
+  margin-top: 25px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.history-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 70vh;
+}
+
+@media(max-width:900px){
+
+.history-header{
+flex-direction:column;
+gap:20px;
+align-items:flex-start;
+}
+
+.search-box{
+width:100%;
+}
+
+.table-container{
+overflow-x:auto;
+}
+
+}
