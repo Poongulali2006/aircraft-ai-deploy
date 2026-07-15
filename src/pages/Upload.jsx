@@ -107,14 +107,12 @@ export default function Upload() {
 );
       console.log("Prediction:", response.data);
 
-      clearInterval(interval);
-
-      navigate("/result", {
-        state: {
-          ...response.data,
-          filename: file.name,
-        },
-      });
+navigate("/result", {
+  state: {
+    ...response.data,
+    filename: file.name,
+  },
+});
 
     } catch (err) {
   console.log(err);

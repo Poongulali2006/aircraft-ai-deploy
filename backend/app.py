@@ -11,8 +11,10 @@ Base.metadata.create_all(bind=engine)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-    "*"
-],
+        "http://localhost:5173",
+        "https://aircraft-ai-deploy.vercel.app",
+        "https://aircraft-ai-deploy-eqfpu3ei7-poongulalis-projects.vercel.app"
+    ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
