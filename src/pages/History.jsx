@@ -33,7 +33,7 @@ export default function History() {
 
   useEffect(() => {
     const result = history.filter((item) =>
-      item.engine.toLowerCase().includes(search.toLowerCase())
+      item.engine_id.toLowerCase().includes(search.toLowerCase())
     );
 
     setFilteredHistory(result);
@@ -143,9 +143,9 @@ export default function History() {
 
                   <td>{item.id}</td>
 
-                  <td>{item.engine}</td>
+                  <td>{item.engine_id}</td>
 
-                  <td>{item.file}</td>
+                  <td>{item.filename}</td>
 
                   <td>{item.remaining_cycles}</td>
 
@@ -157,7 +157,7 @@ export default function History() {
                     </span>
                   </td>
 
-                  <td>{item.date}</td>
+                  <td>{item.created_at}</td>
 
                 </tr>
               ))}

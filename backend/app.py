@@ -134,6 +134,7 @@ def history():
 
     for row in data:
         result.append({
+            "id": row.id,
             "engine_id": row.engine_id,
             "filename": row.filename,
             "remaining_cycles": row.remaining_cycles,
@@ -144,5 +145,4 @@ def history():
         })
 
     db.close()
-
     return result
