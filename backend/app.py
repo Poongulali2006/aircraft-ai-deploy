@@ -4,6 +4,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from database import engine, SessionLocal
 from models import Base, Prediction
 from datetime import datetime
+import os
 
 app = FastAPI()
 Base.metadata.create_all(bind=engine)

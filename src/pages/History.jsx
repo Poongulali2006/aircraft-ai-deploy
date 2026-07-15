@@ -17,7 +17,9 @@ export default function History() {
 
   const fetchHistory = async () => {
     try {
-      const res = await axios.get("http://127.0.0.1:8000/history");
+      const res = await axios.get(
+  "https://aircraft-ai-backend.onrender.com/history"
+);
 
       setHistory(res.data);
       setFilteredHistory(res.data);

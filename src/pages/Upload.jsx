@@ -102,9 +102,9 @@ export default function Upload() {
       formData.append("file", file);
 
       const response = await axios.post(
-        "http://127.0.0.1:8000/predict",
-        formData
-      );
+  "https://aircraft-ai-backend.onrender.com/predict",
+  formData
+);
       console.log("Prediction:", response.data);
 
       clearInterval(interval);
